@@ -13,3 +13,11 @@ And then configure your project as follows:
 
 - `src/pqrs/osx/application/*.swift`
 - `include/pqrs/osx/application/impl/Bridging-Header.h` as Bridging Header
+
+## Refreshing vendored dependencies
+
+Run the following command from the repository root.
+
+```shell
+make -C vendor update
+```
