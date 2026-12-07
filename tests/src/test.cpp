@@ -1,8 +1,8 @@
+#include <atomic>
 #include <boost/ut.hpp>
 #include <objc/message.h>
 #include <objc/runtime.h>
 #include <pqrs/osx/application.hpp>
-#include <atomic>
 #include <thread>
 
 namespace {
